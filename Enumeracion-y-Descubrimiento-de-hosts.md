@@ -4,6 +4,7 @@
 
 ##NMAP
   **-PR**  --> ARP Host Discovery
+
   **-sn**  --> Sin escaneo de puertos
   **-n**   --> Sin resolucion de nombres
   **-PE**  --> Escaneo con ping ECHO
